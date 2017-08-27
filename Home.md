@@ -1,1 +1,2 @@
-Welcome to the titp wiki!
+# このwikiは
+Steamなどで配信されているゲーム「This Is the Police」の攻略wikiです。
